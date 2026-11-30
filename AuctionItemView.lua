@@ -10,14 +10,14 @@ local GameTooltip = GameTooltip
 -- box kept for a histogram of the item's prices, and the list of every listing (its price per
 -- item, how many are available at it, and time left); on the right, buying, by quantity
 -- (starting at one), always from the cheapest up, at each listing's price per item. Listings
--- are shown, not picked. A commodity (copper ore) is one purchase however many are bought, through Blizzard's own
--- buy dialog, which waits for the server's price and asks to confirm. Items are one purchase per
--- item, and the game needs a click for each: the player confirms the batch once (its count and
--- total), then each click on the Buy button buys one item, the cheapest left, with its buyout
--- (CLAUDE.md section 3 exception), waiting for the server's answer and the listings' update
--- before the next, and never spending past the total confirmed; an item sold to someone else
--- meanwhile is skipped for the next cheapest. Listings with no buyout and the player's own are
--- left out.
+-- are shown, not picked. A commodity (copper ore) is one purchase however many are bought,
+-- through Blizzard's own buy dialog, which waits for the server's price and asks to confirm.
+-- Items are one purchase per item, and the game needs a click for each: the player confirms the
+-- batch once (its count and total), then each click on the Buy button buys one item, the
+-- cheapest left, with its buyout (CLAUDE.md section 3 exception), waiting for the server's
+-- answer and the listings' update before the next, and never spending past the total
+-- confirmed; an item sold to someone else meanwhile is skipped for the next cheapest. Listings
+-- with no buyout and the player's own are left out.
 local ItemView = {}
 ns.ItemView = ItemView
 

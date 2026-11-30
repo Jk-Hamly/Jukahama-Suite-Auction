@@ -2,7 +2,7 @@
 ## Title: Jukahama Suite - Auction
 ## IconTexture: Interface\Icons\INV_Misc_Gear_01
 ## Notes: Turns the auction house's Buy tab into a browser that filters and sorts listings by item stats.
-## Version: 0.1.3
+## Version: 0.1.4
 ## Dependencies: Jukahama_Suite_Core
 ## Group: Jukahama_Suite_Core
 

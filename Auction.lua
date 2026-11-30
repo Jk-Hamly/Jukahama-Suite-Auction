@@ -46,7 +46,7 @@ end
 local AUCTION_HOUSE_ADDON = "Blizzard_AuctionHouseUI"
 
 function Module:OnInitialize()
-  -- Always on, with no switch (CLAUDE.md section 7 exception): this undoes one set before.
+  -- Always on, with no switch (CLAUDE.md section 7): this undoes one set before.
   self.db.enabled = true
   self:RegisterOptionsPage()
 end

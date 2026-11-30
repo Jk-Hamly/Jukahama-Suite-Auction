@@ -104,18 +104,12 @@ function Categories:Create(parent, onChosenCallback)
 
   ns.AddBlizzardBackdrop(parent, AuctionHouseFrame.CategoriesList.Background, 0, false)
 
-  scrollBox = CreateFrame("Frame", nil, parent, Style.Templates.LIST)
+  local view
+  scrollBox, view = Style:CreateScrollList(parent, metrics.CATEGORY_ROW_HEIGHT)
   scrollBox:SetPoint("TOPLEFT", metrics.CATEGORY_LIST_LEFT, -metrics.CATEGORY_LIST_TOP)
   scrollBox:SetPoint("BOTTOMRIGHT", -metrics.CATEGORY_LIST_RIGHT, metrics.CATEGORY_LIST_BOTTOM)
-  local scrollBar = CreateFrame("EventFrame", nil, parent, Style.Templates.SCROLL_BAR)
-  scrollBar:SetPoint("TOPLEFT", scrollBox, "TOPRIGHT", metrics.CATEGORY_BAR_GAP, 0)
-  scrollBar:SetPoint("BOTTOMLEFT", scrollBox, "BOTTOMRIGHT", metrics.CATEGORY_BAR_GAP,
-    metrics.CATEGORY_BAR_BOTTOM)
-  local view = CreateScrollBoxListLinearView()
   view:SetPadding(0, 0, metrics.CATEGORY_LIST_PADDING, 0, 0)
   view:SetElementInitializer(Style.Templates.AUCTION_CATEGORY_BUTTON, InitButton)
-  ScrollUtil.InitScrollBoxListWithScrollBar(scrollBox, scrollBar, view)
-  Style:EnableSmoothScrolling(scrollBox, scrollBar)
 end
 
 -- Clears the chosen category, closing its path, for a search across every category.
